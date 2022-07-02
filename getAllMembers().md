@@ -1,5 +1,5 @@
 `getAllMembers()` - *version 1.0.0*<br><br>
-The getAllMembers method is used to return the whole list of members within the ACM Chapter. This method does not include any API calls, so it quickly returns the entire member list. This is used when you need to retrieve the whole list of members in a timely manner.
+The `getAllMembers` method is used to return the whole list of members within the ACM Chapter. This method does not include any API calls, so it quickly returns the entire member list. This is used when you need to retrieve the whole list of members in a timely manner.
 
 ## About
 * **Input Parameters**: none.<br>
