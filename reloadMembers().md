@@ -1,6 +1,6 @@
 `reloadMembers()` - _version 1.0.0_<br><br>
 
-The `reloadMembers` method updates the member list with the most recent roster data from your chapter. This is to be used when recent may have been made to the roster and you want to ensure the member list data is up-to-date.
+The `reloadMembers` method updates the member list with the most recent roster data from your chapter. This is to be used when recent changes may have been made to the roster and you want to ensure the member list data is up-to-date.
 
 ## About
 * **Input Parameters**: none.<br>
