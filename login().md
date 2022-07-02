@@ -16,7 +16,7 @@ async function main() {
     
     // log in to ACM client, store members in variable
     await client.login("username", "password")
-        .then((res) => memberList = res))
+        .then((res) => memberList = res)
         .catch((err) => console.error(err));
 }
 
