@@ -12,7 +12,7 @@ const Chapter = require("acm-roster");
 
 async function main() {
     const client = new Chapter();
-    const memberList = [];
+    var memberList = [];
     
     // log in to ACM client, store members in variable
     await client.login("username", "password")
