@@ -10,7 +10,7 @@ To see more details on the method, such as the return type and input parameters,
 * [`getAllMembers`](https://github.com/mgrist/acm-roster/wiki/getAllMembers) - Retrieves the entire list of members from your chapter.
 * [`getMemberByID`](https://github.com/mgrist/acm-roster/wiki/getMemberById) - Fetches a members data based on a specific ACM ID.
 * [`getMemberByEmail`](https://github.com/mgrist/acm-roster/wiki/getMemberByEmail) - Searches roster for members with a certain email address.
-* [`getMembersByFristName`](https://github.com/mgrist/acm-roster/wiki/getMembersByFristName) - Retrieves all members with a specific first name.
+* [`getMembersByFristName`](https://github.com/mgrist/acm-roster/wiki/getMembersByFirstName) - Retrieves all members with a specific first name.
 * [`getMembersByLastName`](https://github.com/mgrist/acm-roster/wiki/getMembersByLastName) - Retrieves all members with a specific last name.
 * `getMembersByAffiliation` - Retrieves all members that belong to a specific affiliation, such as Angelo State University.
 * `getMembersByType` - Retrieves all members of a specific type. Types can include Chapter Member, Secretary, Treasurer, Vice Chair, Chair, Faculty Sponsor, or any other chapter roles you may have created.
