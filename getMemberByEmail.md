@@ -18,7 +18,12 @@ async function main() {
 
       // get members information
       const memberData = client.getMemberByEmail("test@email.com");
-      console.log(memberData.firstName, memberData.lastName);
+
+      if (!memberData) {
+        console.log("no member found with that email");
+      } else {
+        console.log(memberData.firstName, memberData.lastName);
+      }
     } catch (err) {
       console.log("-- Critical --");
       throw err;
