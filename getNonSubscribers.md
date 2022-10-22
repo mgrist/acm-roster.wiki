@@ -1,4 +1,4 @@
-`getSubscribers()` - *version 1.0.0*<br><br>
+`getNonSubscribers()` - *version 1.0.0*<br><br>
 The `getNonSubscribers` method is used to return the list of members that are not paying for the subscription to ACM.
 
 ## About
