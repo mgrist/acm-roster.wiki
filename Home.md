@@ -8,7 +8,7 @@ To see more details on the method, such as the return type and input parameters,
 * [`login`](https://github.com/mgrist/acm-roster/wiki/login) - Logs your client into ACM Panel to access your chapter roster data.
 * [`reloadMembers`](https://github.com/mgrist/acm-roster/wiki/reloadMembers) - Updates member list with the most recent roster data. Used when changes have been made to the roster and you want to refresh the members.
 * [`getAllMembers`](https://github.com/mgrist/acm-roster/wiki/getAllMembers) - Retrieves the entire list of members from your chapter.
-* `getMemberByID` - Fetches a members data based on a specific ACM ID.
+* [`getMemberByID`](https://github.com/mgrist/acm-roster/wiki/getMemberById) - Fetches a members data based on a specific ACM ID.
 * `getMemberByEmail` - Searches roster for members with a certain email address.
 * `getMembersByFristName` - Retrieves all members with a specific first name.
 * `getMembersByLastName` - Retrieves all members with a specific last name.
