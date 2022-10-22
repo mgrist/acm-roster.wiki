@@ -13,7 +13,7 @@ To see more details on the method, such as the return type and input parameters,
 * [`getMembersByFirstName`](https://github.com/mgrist/acm-roster/wiki/getMembersByFirstName) - Retrieves all members with a specific first name.
 * [`getMembersByLastName`](https://github.com/mgrist/acm-roster/wiki/getMembersByLastName) - Retrieves all members with a specific last name.
 * [`getMembersByType`](https://github.com/mgrist/acm-roster/wiki/getMembersByType) - Retrieves all members of a specific type. Types can include Chapter Member, Secretary, Treasurer, Vice Chair, Chair, Faculty Sponsor, or any other chapter roles you may have created.
-* `getActiveMembers` - Retrieves all members with an active ACM membership.
+* `getSubscribers` - Retrieves all members with an ACM Subscription.
 * `getInactiveMembers` - Retrieves all members that do not have an active ACM membership.
 * `isMember` - Determines if a user is a registered member of your chapter.
 * `isActiveMember` - Determines if a user is an active ACM Member.
