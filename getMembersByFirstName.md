@@ -18,7 +18,7 @@ async function main() {
       await client.login("username", "password");
 
       // get members with first name "Matthew"
-      memberList = await client.getMembersByFristName("Matthew");
+      memberList = await client.getMembersByFirstName("Matthew");
 
       if (memberList.length === 0) {
         console.log("no member found with that first name.");
