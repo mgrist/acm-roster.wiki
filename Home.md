@@ -6,7 +6,7 @@ acm-roster is an npm ([node.js](https://nodejs.org/en/)) package that fetches th
 # Available Methods
 To see more details on the method, such as the return type and input parameters, click the method name.
 * [`login`](https://github.com/mgrist/acm-roster/wiki/login) - Logs your client into ACM Panel to access your chapter roster data.
-* [`reloadMembers`](https://github.com/mgrist/acm-roster/wiki/reloadMembers) - Updates member list with the most recent roster data. Used when changes have been made to the roster and you want to refresh the members.
+* [`refreshRoster`](https://github.com/mgrist/acm-roster/wiki/refreshRoster) - Updates member list with the most recent roster data. Used when changes have been made to the roster and you want to refresh the members.
 * [`getAllMembers`](https://github.com/mgrist/acm-roster/wiki/getAllMembers) - Retrieves the entire list of members from your chapter.
 * [`getMemberByID`](https://github.com/mgrist/acm-roster/wiki/getMemberById) - Fetches a members data based on a specific ACM ID.
 * [`getMemberByEmail`](https://github.com/mgrist/acm-roster/wiki/getMemberByEmail) - Searches roster for members with a certain email address.
