@@ -4,7 +4,7 @@ The `getAllMembers` method is used to return the whole list of members within th
 ## About
 * **Input Parameters**: none.<br>
 * **Return Type**: promise - on success, the updated member list is returned in an array of objects, and on failure an error message.
-* **Async**: yes - returns a promise.
+* **Async**: no.
 * **Important Note**: this method cannot be called before the login method.
 
 ## Example
