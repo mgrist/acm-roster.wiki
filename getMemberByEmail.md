@@ -3,7 +3,7 @@ The `getMemberByEmail` method is used to return specific member information base
 
 ## About
 * **Input Parameters**: string - an email address.<br>
-* **Return Type**: Promise<object | undefined> - On success, the member information in an object (or undefined if member not found) or an error message.
+* **Return Type**: object | undefined - On success, the member information in an object (or undefined if member not found) or an error message.
 
 ## Example
 ```js
