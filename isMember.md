@@ -16,7 +16,7 @@ async function main() {
       // log in to chapters ACM account
       await client.login("acm-username", "acm-password");
 
-      if (isMember(12345678)) {
+      if (client.isMember(12345678)) {
         ...
       }
     } catch (err) {
