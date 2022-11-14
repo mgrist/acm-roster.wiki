@@ -1,5 +1,5 @@
 `inactiveSize()` - *version 1.0.0*<br><br>
-Returns the number of chapter members subscribed to ACM.
+Returns the number of inactive/expired chapter members.
 
 ## About
 * **Input Parameters**: none.<br>
@@ -16,9 +16,7 @@ async function main() {
       // log in to chapters ACM account
       await client.login("acm-username", "acm-password");
 
-      if (client.inactiveSize() > 100) {
-        ...
-      }
+      console.log("Number of expired members: ", client.inactiveSize());
     } catch (err) {
       throw err;
     }
