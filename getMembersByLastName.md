@@ -3,7 +3,7 @@ The `getMembersByLastName` method is used to return the list of members with a s
 
 ## About
 * **Input Parameters**: string - members first name. Accepts upper and lowercase format. Function transforms name into correct format.<br>
-* **Return Type**: Promise<object[]> - on success, an array of member objects (if no matches then an empty array). On error, an error message.
+* **Return Type**: object[] - on success, an array of member objects (if no matches then an empty array). On error, an error message.
 * **Important Note**: this method cannot be called before the login method.
 
 ## Example
