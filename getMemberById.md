@@ -3,7 +3,7 @@ The `getMemberById` method is used to return specific member information based o
 
 ## About
 * **Input Parameters**: (string | number) - an ACM ID as a string or number.<br>
-* **Return Type**: Promise<object | undefined> - On success, the member information in an object (or undefined if member not found) or an error message.
+* **Return Type**: object | undefined - On success, the member information in an object (or undefined if member not found) or an error message.
 * **Important Note**: this method cannot be called before the login method.
 
 ## Example
