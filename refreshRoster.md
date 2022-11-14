@@ -1,6 +1,6 @@
-`reloadMembers()` - _version 1.0.0_<br><br>
+`refreshRoster()` - _version 1.0.0_<br><br>
 
-The `reloadMembers` method updates the member list with the most recent roster data from your chapter. This is useful when recent changes may have been made to the roster (e.g. members have been added or removed) and you want to ensure the member list data is up-to-date.
+The `refreshRoster` method updates the member list with the most recent roster data from your chapter. This is useful when recent changes may have been made to the roster (e.g. members have been added or removed) and you want to ensure the member list data is up-to-date.
 
 ## About
 * **Input Parameters**: none.<br>
@@ -24,7 +24,7 @@ async function main() {
     ...
 
       // update memberList with most recent roster data
-      memberList = await client.reloadMembers();
+      memberList = await client.refreshRoster();
     } catch (err) {
       console.log("-- Critical Error --");
       throw err;
